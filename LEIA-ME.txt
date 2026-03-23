@@ -1,0 +1,181 @@
+# LEIA-ME PRIMEIRO.txt
+
+╔════════════════════════════════════════════════════════════════════╗
+║                                                                    ║
+║           📚 PROJETO BASEROW API - TABELA BIBLIOTECA 📚            ║
+║                                                                    ║
+║                    Documentação Completa Pronta                    ║
+║                                                                    ║
+╚════════════════════════════════════════════════════════════════════╝
+
+🎯 O QUE VOCÊ TEM AQUI?
+
+✅ Documentação completa de uma API Baserow
+✅ Tabela Biblioteca totalmente estruturada
+✅ 5 livros de exemplo prontos para usar
+✅ Endpoints GET, POST, PATCH, DELETE
+✅ Exemplos com curl e Python
+✅ Script Python para automatizar tudo
+✅ Guia de publicação no GitHub
+✅ Explicações em português
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 ARQUIVOS DO PROJETO
+
+1. README.md        ← COMECE POR AQUI (documentação principal)
+2. BIBLIOTECA.md    ← Detalhes da tabela e dados
+3. GITHUB.md        ← Como publicar no GitHub
+4. biblioteca.py    ← Script Python pronto para usar
+5. INDEX.md         ← Índice completo do projeto
+6. LEIA-ME.txt      ← Este arquivo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚡ INÍCIO RÁPIDO (5 MINUTOS)
+
+1. Abra: README.md
+   (Use qualquer editor: Bloco de Notas, VS Code, etc.)
+
+2. Leia a seção: "📚 Banco de Dados e Tabelas"
+   Veja os 5 livros de exemplo
+
+3. Copie um exemplo de requisição (cURL ou Python)
+   Use com seu token do Baserow
+
+4. Pronto! Você já sabe como usar a API
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔐 CONFIGURAÇÃO RÁPIDA
+
+1. Acesse: https://app.baserow.io
+2. Copie seu Token API (User Settings → API tokens)
+3. Abra: biblioteca.py (com editor de texto)
+4. Linha 19: Cole seu token no lugar de "SEU_TOKEN_AQUI"
+5. Salve o arquivo
+6. Abra PowerShell em d:\baserow
+7. Execute: python biblioteca.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 BANCO DE DADOS
+
+ID do Banco:     385202
+ID da Tabela:    898818
+Nome da Tabela:  Biblioteca
+Total de Livros: 5 (exemplos)
+Status:          ✅ Operacional
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 OS 5 LIVROS
+
+1. Dom Casmurro
+   Autor: Machado de Assis
+   Ano: 1899
+   Status: ✅ Disponível
+
+2. A Revolução dos Bichos
+   Autor: George Orwell
+   Ano: 1945
+   Status: ❌ Indisponível
+
+3. O Pequeno Príncipe
+   Autor: Antoine de Saint-Exupéry
+   Ano: 1943
+   Status: ✅ Disponível
+
+4. Sapiens
+   Autor: Yuval Noah Harari
+   Ano: 2014
+   Status: ✅ Disponível
+
+5. Uma Breve História da Física
+   Autor: Leonard Susskind
+   Ano: 2020
+   Status: ❌ Indisponível
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 CAMPOS DA TABELA
+
+• Título (Texto) - Campo principal
+• Autor (Texto)
+• ISBN (Texto)
+• Data de Publicação (Data)
+• Categoria (Select: Ficção, Não-Ficção, Ciência, História)
+• Disponível (Sim/Não)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔗 BASE URL DA API
+
+https://api.baserow.io/api/database/rows/898818/
+
+Use para fazer requisições HTTP (GET, POST, PATCH, DELETE)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ PRÓXIMOS PASSOS
+
+1. ✓ Ler README.md completamente
+2. ✓ Testar um exemplo com curl ou Postman
+3. ✓ Configurar e rodar o script Python
+4. ✓ Publicar no GitHub (opcional)
+5. ✓ Compartilhar com a equipe
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🆘 AJUDA RÁPIDA
+
+P: Onde vejo exemplos de requisições?
+R: No README.md, seção "📌 Endpoints"
+
+P: Como uso em Python?
+R: Veja o script biblioteca.py ou seção "Como Usar" do README
+
+P: Meu token não funciona?
+R: Gere um novo token no Baserow e substitua no arquivo
+
+P: Como publico no GitHub?
+R: Siga o guia em GITHUB.md
+
+P: Quero ver mais detalhes?
+R: Abra BIBLIOTECA.md para documentação completa
+
+P: Qual é a estrutura dos dados?
+R: Veja BIBLIOTECA.md, seção "🏗️ Estrutura da Tabela"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 RECURSOS ÚTEIS
+
+• Documentação Baserow: https://baserow.io/docs/
+• Comunidade: https://community.baserow.io/
+• GitHub: https://github.com/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 DICA IMPORTANTE
+
+Este projeto é:
+✅ Documentado em Português
+✅ Pronto para usar em produção
+✅ Ideal para aprender sobre APIs
+✅ Facilmente adaptável para outras tabelas
+✅ Perfeito para trabalhos e projetos
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 COMECE AGORA
+
+Abra: README.md
+
+Divirta-se! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Última atualização: Março 2026
+Versão: 1.0
+Status: ✅ Completo e testado
